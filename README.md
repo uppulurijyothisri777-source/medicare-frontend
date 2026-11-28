@@ -61,3 +61,4 @@ The API helper sends `Authorization: Bearer <token>` after login. The backend mu
 - Every successful login asks for a 6-digit demo verification code shown on the verification screen.
 - Demo accounts and records are stored in this browser's localStorage. Clearing browser storage removes them.
 - This is a frontend demonstration. For a real deployment, enforce roles and permissions in the Spring Boot backend; do not allow users to self-assign Admin or other privileged roles. Send OTPs from a trusted backend over email/SMS rather than exposing the code in the UI.
+"# medicare-frontend" 
